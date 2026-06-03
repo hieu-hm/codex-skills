@@ -1,0 +1,7 @@
+interface:
+  display_name: "Excel Agent Workbench"
+  short_description: "Excel analysis and workbook QA"
+  default_prompt: "Use $excel-agent-workbench to inspect, clean, modify, analyze, or generate an Excel workbook with formulas, charts, validation, and a final verification pass."
+
+policy:
+  allow_implicit_invocation: true

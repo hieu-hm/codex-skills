@@ -1,0 +1,4 @@
+interface:
+  display_name: "Zalo"
+  short_description: "Work with Zalo OA, ZNS, web, and desktop workflows in Codex."
+  default_prompt: "Help me work with Zalo in Codex."

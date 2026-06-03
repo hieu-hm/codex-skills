@@ -1,0 +1,32 @@
+{
+  "name": "zalo-agent",
+  "version": "0.1.0+codex.20260603065429",
+  "description": "Codex workflows and helpers for Zalo OA, ZNS, web, and desktop work.",
+  "author": {
+    "name": "Local developer"
+  },
+  "keywords": [
+    "zalo",
+    "zalo-oa",
+    "zns",
+    "vietnam"
+  ],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Zalo Agent",
+    "shortDescription": "Work with Zalo OA, ZNS, web, and desktop workflows.",
+    "longDescription": "Zalo Agent gives Codex a focused workflow for Zalo tasks: Official Account and OpenAPI integrations, ZNS and template-message planning, token refresh, webhook implementation guidance, safe message drafting, and Browser or Computer Use automation for Zalo web and desktop. It does not store credentials; live API work expects environment variables or user-provided secret storage.",
+    "developerName": "Local developer",
+    "category": "Productivity",
+    "capabilities": [
+      "Automation",
+      "API",
+      "Messaging"
+    ],
+    "defaultPrompt": [
+      "Help me integrate a Zalo OA workflow.",
+      "Draft a Zalo OA message flow.",
+      "Check my Zalo API setup."
+    ]
+  }
+}
