@@ -1,0 +1,4 @@
+interface:
+  display_name: "Odoo"
+  short_description: "Work on Odoo addons with version-aware workflows."
+  default_prompt: "Help me inspect and modify this Odoo addon safely."
