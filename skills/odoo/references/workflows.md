@@ -44,6 +44,7 @@ Use the exact command style supported by the detected Odoo version. Some command
 - Avoid broad `search([])` in request paths.
 - Verify indexes or SQL constraints for frequently searched fields.
 - Measure with Odoo profiling or SQL logs when available instead of guessing.
+- For SQL-level diagnosis, use `postgresql-debug.md` and tie every slow query back to the Odoo model, domain, rule, or compute path that produced it.
 
 ## View/XML Checklist
 

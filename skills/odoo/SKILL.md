@@ -1,6 +1,6 @@
 ---
 name: odoo
-description: Use when Codex needs to inspect, debug, modify, test, migrate, or review Odoo source code, addons, custom modules, manifests, ORM models, XML views, security rules, controllers, reports, assets, Owl/JavaScript, upgrade scripts, or Odoo.sh/deployment configuration. Always apply version-aware Odoo workflows before using docs or code patterns.
+description: Use when Codex needs to inspect, debug, modify, test, migrate, or review Odoo source code, addons, custom modules, manifests, ORM models, XML views, security rules, controllers, reports, assets, Owl/JavaScript, PostgreSQL data/debugging, upgrade scripts, or Odoo.sh/deployment configuration. Always apply version-aware Odoo workflows before using docs or code patterns.
 ---
 
 # Odoo
@@ -44,6 +44,7 @@ Then follow the task-specific checklist:
 - **Controllers/API**: verify route auth, CSRF, sudo usage, request env user, public access, and input validation.
 - **Reports/QWeb**: inspect report action, template XML IDs, paper format, language/company context, and assets.
 - **JS/assets**: treat module format, Owl APIs, registries, services, and asset declarations as version-specific.
+- **PostgreSQL/debug data**: read `references/postgresql-debug.md`; inspect database state read-only first and map findings back to ORM, rules, context, cache, and module metadata before proposing direct DB changes.
 - **Tests**: prefer the repo's existing Odoo test command and tags. If absent, read `references/workflows.md`.
 - **Migration/upgrade**: compare source and target versions explicitly; never assume a migration pattern is cross-version.
 
@@ -51,6 +52,7 @@ Then follow the task-specific checklist:
 
 - Read `references/versioning.md` when version, docs URL, or source compatibility matters.
 - Read `references/workflows.md` for module inspection, test commands, security checks, and performance checks.
+- Read `references/postgresql-debug.md` when the task involves `psql`, Odoo database state, slow SQL, failed upgrades, XML IDs, views in DB, module state, record rules, or direct data repair.
 
 When the exact current Odoo docs, CLI syntax, or API changed recently, browse the official versioned Odoo documentation before answering.
 
@@ -59,4 +61,5 @@ When the exact current Odoo docs, CLI syntax, or API changed recently, browse th
 - State the detected Odoo version or say it is unknown.
 - Name the addon/module boundaries touched.
 - Include the exact test command used or explain why tests were not run.
+- For database debugging, state whether queries were read-only and whether direct DB writes were avoided.
 - For uncertain version compatibility, say what local evidence supports the choice.
